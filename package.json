@@ -1,6 +1,6 @@
 {
   "name": "corvette-builder",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A realistic 3D Corvette configurator with live Israeli prices",
   "main": "electron/main.cjs",
   "scripts": {
@@ -29,7 +29,9 @@
   },
   "homepage": "https://github.com/DevGod100/corvette-builder#readme",
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.25.0"
+    "@anthropic-ai/sdk": "^1.25.0",
+    "oidn-webgpu": "^0.7.1",
+    "three-gpu-pathtracer": "^0.0.31"
   },
   "devDependencies": {
     "@gltf-transform/core": "^4.5.1",

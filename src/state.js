@@ -4,7 +4,7 @@ export const DEFAULT = {
   v: 1, name: 'My Corvette', car: { id: 'c8', year: 2026, version: 'Stingray 2LT', body: 'coupe' },
   paint: { color: '#b8101a', finish: 'metallic', pattern: 'none', color2: '#111111', color3: '#8a8d92', scale: 1, shiftA: '#00c8ff', shiftB: '#b400ff', two: 'none', split: .42 },
   stripe: { type: 'none', color: '#111111', color2: '#c9ccd1', width: 1 }, roof: { on: false, color: '#0a0a0b', finish: 'gloss', pattern: 'none' }, hoodPaint: { on: false, color: '#0a0a0b', finish: 'gloss', pattern: 'none' }, kitPaint: { color: '#17181a', finish: 'gloss', pattern: 'carbon', color2: '#050505' },
-  chrome: { color: '#e6e6e6', finish: 'chrome' }, badges: 'stock',
+  chrome: { color: '#e6e6e6', finish: 'chrome' }, sideTrim: { mode: 'auto', color: '#08080a', finish: 'gloss' }, badges: 'stock',
   wheels: { style: 'factory', stockFinish: true, paint: { color: '#8d9094', finish: 'metallic' }, lipOn: false, lip: '#d9dadd', lipFinish: 'chrome', caliper: '#c8102e', caliperFinish: 'gloss', lug: '#9a9a9a', spokes: 0, size: 1, width: 1, dish: 0, tireText: '', tireColor: '#ffffff', sidewall: 'black', disc: 'iron' },
   interior: { stock: true, seat: { mat: 'nappa', color: '#1a1a1c', quilt: false }, panel: { mat: 'leather', color: '#1a1a1c' }, carpet: { color: '#17171a' }, stitch: '#c8102e', belt: '#111111', trim: { color: '#202226', finish: 'gloss', pattern: 'carbon', color2: '#050505' } },
   glass: { color: '#0b0f12', tint: .35, mirror: false, lens: 0, lensColor: '#ffffff' }, engine: { cover: { color: '#b8101a', finish: 'gloss', pattern: 'none' } }, exhaustSound: 'stock',

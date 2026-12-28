@@ -7,13 +7,13 @@ All from Sketchfab, licensed [CC Attribution 4.0](https://creativecommons.org/li
 | Used for | Model | Artist |
 | --- | --- | --- |
 | C8 | [2019 Chevrolet Corvette C8 Stingray](https://sketchfab.com/3d-models/790c40ccff6843eab0b7b4bd18421ff8) | Hari Prasath R |
-| C7 | [Chevrolet Corvette (C7)](https://sketchfab.com/3d-models/2b509d1bce104224b147c81757f6f43a) | Martin Trafas |
-| C6 | [C6 Corvette](https://sketchfab.com/3d-models/90ec23ca50104ad5946377518ec6eeca) | SamTrav |
-| C5 | [Chevrolet Corvette C5 (Blue)](https://sketchfab.com/3d-models/283f9ddde44f4caeacb544d4057dcd3d) | Randomness |
-| C4 | [Chevrolet Corvette C4](https://sketchfab.com/3d-models/944ec751e0334d58b249cb983147e7e9) | Randomness |
-| C3 | [Vette](https://sketchfab.com/3d-models/bcda727b04e44b1cb22276771e6bc553) | mononofu |
-| C2 | [Chevrolet Corvette (C2) 1963](https://sketchfab.com/3d-models/e087bd34f95840aa8afc006b48b147bc) | jpo1703 |
-| C1 | [Lucifer’s Corvette - 1960 Chevrolet Corvette C1](https://sketchfab.com/3d-models/507ee2e6d6a34a3db7bf8373c70fecff) | sharingan |
+| Seven more wheels and the tyre | [Alloy Wheel Rims (Free)](https://sketchfab.com/3d-models/5e04d32fcb174e3b882857168ddb2059) | Imagigoo |
+| Forged split-spoke wheel | [(FREE) Wheels SDC - Pure Performance](https://sketchfab.com/3d-models/eebae2592aa94ffabc886694bb6d096c) | SDC PERFORMANCE |
+| Wide six-spoke wheel | [(FREE) Wheels - RST-Carbon SDC](https://sketchfab.com/3d-models/72d881058d4b490c8b408c655e962801) | SDC PERFORMANCE |
+| Hexagon wheel | [(FREE) Wheels - Lamborghini Revuelto - SDC](https://sketchfab.com/3d-models/90d1387adf634fa19923000452fb60a0) | SDC PERFORMANCE |
+| Fifteen-spoke wheel | [Vossen VFS2](https://sketchfab.com/3d-models/671ea5f9079e4826a484e797f0b267b6) | jonver87 |
+| Directional wheel | [Vossen VPS 315T](https://sketchfab.com/3d-models/9479e07055a14102ae8efb3b8658f9da) | jonver87 |
+| Brake | [Brake Disk Sport Carbon Ceramic](https://sketchfab.com/3d-models/89de11361d504f479e5cb2df427699ab) | the 86 guy |
 | Seat | [Recaro Speed Seat](https://sketchfab.com/3d-models/aee04f6cc4304e689559e121f87b24f6) | Sukimoto |
 | Wheel | [Work Meister S1 3P Wheel](https://sketchfab.com/3d-models/7205c04f3cb24a7dbdaf6a304fb31f21) | alexanderlyreo |
 | Wheel | [BBS Turbofan Wheel](https://sketchfab.com/3d-models/67fc5dc7cb624908bdb86442e6bec99c) | l-odin |
@@ -30,3 +30,11 @@ All from Sketchfab, licensed [CC Attribution 4.0](https://creativecommons.org/li
 ## Trademarks
 
 This is a fan project and is not connected with General Motors. Corvette and Chevrolet are trademarks of General Motors. Other names belong to their owners.
+
+## Engine sound
+
+`public/audio/v8.flac` is cut from the recording "Z06 engine" on Wikimedia Commons (from YouTube video 8kg9FOz-zR8), licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). It was cut into single engine cycles, levelled and filtered.
+
+## Photo quality
+
+Path tracing by [three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer) (MIT). Noise removal by [oidn-webgpu](https://www.npmjs.com/package/oidn-webgpu) with Intel Open Image Denoise weights (Apache 2.0, licence in `public/oidn/LICENSE.txt`).

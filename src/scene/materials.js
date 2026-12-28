@@ -92,7 +92,7 @@ export class Surface extends THREE.MeshPhysicalMaterial {
   set(o = {}) {
     const f = FINISHES[o.finish] || FINISHES.gloss, u = this.u; if (o.color) this.color.set(o.color);
     const pat = PATTERNS.indexOf(o.pattern || 'none'), cf = pat === 1 || pat === 2;
-    this.metalness = cf ? Math.max(f.m, .35) : f.m; this.roughness = f.r; this.clearcoat = f.c ?? 1; this.clearcoatRoughness = f.cr ?? .02; const sh = f.sheen ? 1 : 0; this.sheen = sh; if (sh) { this.sheenColor.set(o.color).lerp(C('#fff'), .3); this.sheenRoughness = .35; }
+    this.metalness = cf ? Math.max(f.m, .35) : f.m; this.roughness = f.r; this.clearcoat = f.c ?? 1; this.clearcoatRoughness = f.cr ?? .02; this.specularIntensity = f.c === 1 && f.m < .3 ? .12 : 1; /* Colour under lacquer has almost no shine of its own, so black stays black. */ const sh = f.sheen ? 1 : 0; this.sheen = sh; if (sh) { this.sheenColor.set(o.color).lerp(C('#fff'), .3); this.sheenRoughness = .35; }
     if (o.rough != null) this.roughness = o.rough;
     u.uCol2.value.set(o.color2 || '#111'); u.uCol3.value.set(o.color3 || '#888'); u.uScale.value = o.scale || 1; u.uFlake.value = f.f || 0; u.uBig.value = f.big || 0; u.uDeep.value = f.deep || 0; u.uGlow.value = f.glow ? .9 : 0; u.uPat.value = Math.max(0, pat);
     u.uShift.value = f.s || 0; if (f.pearl) { u.uShA.value.set(o.color || '#fff').lerp(C('#fff'), .45); u.uShB.value.set(o.shiftB || '#ffd9ec').lerp(C(o.color || '#fff'), .4); } else { u.uShA.value.set(o.shiftA || '#00c8ff'); u.uShB.value.set(o.shiftB || '#b400ff'); }

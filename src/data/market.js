@@ -7,6 +7,7 @@ export const SOURCES = {
   ad: { name: 'ad.co.il', url: 'https://www.ad.co.il/car?sp261=13891&sp262=14152', note: '11 listings, several look old' },
   icar: { name: 'iCar price list', url: 'https://www.icar.co.il/מחירון_רכב/מחירון_שברולט_קורבט/', note: 'Official 2026 list price' },
   carzone: { name: 'Carzone', url: 'https://www.carzone.co.il/Chevrolet/Corvette/2026', note: 'Running costs and 2026 sales' },
+  carzoneA5: { name: 'Carzone, Audi A5 2010', url: 'https://www.carzone.co.il/Audi/A5/2010', note: 'Running costs' },
   gma: { name: 'GM Authority', url: 'https://gmauthority.com/blog/2026/04/here-is-2027-corvette-stingray-pricing-with-options-and-packages/', note: '2027 US option prices, effective Nov 2026' },
   guide: { name: 'GM 2027 order guide', url: 'https://www.corvetteblogger.com/docs/2027CorvetteOrderGuide.pdf', note: 'Published 10 Apr 2026' },
 };
@@ -20,16 +21,12 @@ export const IL_LIST = [
 // Yearly running costs published by Carzone for a 2026 Corvette, 15,000 km a year.
 export const RUNNING = { fuel: 14189, insurance: 41300, licence: 4200, km: 15000, kmPerL: 7.4, src: 'carzone' };
 
-// [year, version, body, owners ("yad"), asking price ₪, seller]. Priced Yad2 ads only.
+// The same three costs for the Audi A5 from 2010, for comparison. Fuel is Carzone's yearly figure for 15,000 km.
+export const RUNNING_A5 = { fuel: 12069, insurance: 5500, licence: 4200, km: 15000, src: 'carzoneA5' };
+
+// [year, version, body, owners ("yad"), asking price ₪, seller]. Priced Yad2 ads for the C8 only.
 // Left out: a 2023 at ₪9,999 (a placeholder price) and repeat ads from the same seller.
 export const LISTINGS = [
-  [1987, '5.7 Auto', 'coupe', 2, 100000, 'Private'],
-  [1987, '5.7 Auto', 'coupe', 5, 78000, 'Private'],
-  [1987, '5.7 Auto', 'coupe', 1, 95000, 'Private'],
-  [1992, '5.7 Auto', 'coupe', 1, 130000, 'Private'],
-  [2014, '6.2 Coupe (437 hp)', 'coupe', 5, 350000, 'Private'],
-  [2015, 'Stingray 1LT', 'coupe', 2, 279000, 'Waked Motors'],
-  [2018, 'Stingray 1LT', 'coupe', 2, 379000, 'Icon Motors'],
   [2020, 'Z06 2LZ (listed as 630 hp)', 'coupe', 1, 680000, 'Trade In Rimon'],
   [2021, 'Stingray LT', 'coupe', 3, 425000, 'Private'],
   [2021, 'Stingray 2LT', 'coupe', 3, 420000, 'Private'],
