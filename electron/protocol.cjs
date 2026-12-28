@@ -1,0 +1,4 @@
+// Serves the built app from app://corvette/, so fetch, workers and audio worklets behave as on a normal secure site.
+const { protocol, net } = require('electron'), path = require('path'), { pathToFileURL } = require('url'); const DIST = path.join(__dirname, '..', 'dist');
+exports.register = () => protocol.registerSchemesAsPrivileged([{ scheme: 'app', privileges: { standard: true, secure: true, supportFetchAPI: true, stream: true } }]);
+exports.handle = () => protocol.handle('app', req => { let p = decodeURIComponent(new URL(req.url).pathname); if (p === '/') p = '/index.html'; const f = path.normalize(path.join(DIST, p)); if (!f.startsWith(DIST + path.sep)) return new Response('Not found', { status: 404 }); return net.fetch(pathToFileURL(f).toString()).catch(() => new Response('Not found', { status: 404 })); });
